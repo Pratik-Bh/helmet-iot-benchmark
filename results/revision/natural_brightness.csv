@@ -1,0 +1,13 @@
+model,tertile,n_images,mean_gray,map50,map5095
+YOLOv8n,dark third,162,90.0,68.2,37.6
+YOLOv8n,middle third,161,119.0,71.1,38.9
+YOLOv8n,bright third,162,159.8,74.5,40.8
+YOLO11n,dark third,162,90.0,72.0,39.8
+YOLO11n,middle third,161,119.0,70.2,39.9
+YOLO11n,bright third,162,159.8,73.3,40.5
+YOLOv5nu,dark third,162,90.0,67.2,38.0
+YOLOv5nu,middle third,161,119.0,69.8,38.4
+YOLOv5nu,bright third,162,159.8,74.6,39.8
+SSDLite320-MNv3,dark third,162,90.0,56.7,28.3
+SSDLite320-MNv3,middle third,161,119.0,54.2,27.2
+SSDLite320-MNv3,bright third,162,159.8,53.8,27.2

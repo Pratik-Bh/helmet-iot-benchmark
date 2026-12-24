@@ -1,0 +1,13 @@
+{
+ "frames": 75,
+ "violation_frames": 16,
+ "events": 21,
+ "received": 16,
+ "bytes_stream": 2119085,
+ "bytes_event": 3188,
+ "per_frame_stream": 28254.466666666667,
+ "per_frame_event": 42.50666666666667,
+ "saving_pct": 99.84955771004938,
+ "delay_mean_ms": 117.31533706188202,
+ "delay_p95_ms": 139.02848958969116
+}

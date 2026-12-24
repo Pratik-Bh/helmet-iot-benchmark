@@ -1,0 +1,6 @@
+model,params_M,size_MB,input,lat_med_ms,lat_p95_ms,path
+SSDLite320-MNv3,2.29,9.47,320x320,69.17,92.36,"PyTorch CPU, end-to-end"
+YOLOv8n,3.14,12.78,640x640,133.41,193.37,"PyTorch CPU, end-to-end"
+YOLO11n,2.61,10.67,640x640,116.23,167.71,"PyTorch CPU, end-to-end"
+YOLOv5nu,2.64,10.78,640x640,109.2,124.88,"PyTorch CPU, end-to-end"
+SSDLite320-MNv3,2.29,9.34,320x320,25.0,28.17,ONNX Runtime CPU

@@ -1,0 +1,4 @@
+model,n_images,pooled_map50,map50_lo,map50_hi,pooled_map5095,map5095_lo,map5095_hi
+YOLOv8n,485,70.4,67.6,74.1,38.4,36.5,40.6
+YOLO11n,485,71.2,68.5,74.5,39.4,37.6,41.4
+YOLOv5nu,485,70.3,67.4,74.1,38.2,36.2,40.5

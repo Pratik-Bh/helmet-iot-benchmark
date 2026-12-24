@@ -1,0 +1,27 @@
+{
+ "python": "3.13.16",
+ "torch": "2.11.0+cu130",
+ "cv2": "5.0.0",
+ "onnxruntime": "1.31.1",
+ "ultralytics": "8.4.192",
+ "gpu": "Tesla T4",
+ "config": {
+  "epochs": 50,
+  "imgsz": 640,
+  "batch": 16,
+  "patience": 20,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "cpu_threads": 2,
+  "best_model": "YOLO11n",
+  "best_pre": "bilateral",
+  "int8_mode": {
+   "YOLOv8n": "Conv-only, final head convs FP32",
+   "YOLO11n": "Conv-only, final head convs FP32",
+   "YOLOv5nu": "Conv-only, final head convs FP32"
+  }
+ }
+}

@@ -1,0 +1,51 @@
+noise,level,preprocessing,mean_gray,map50,map5095
+gaussian,1,none,76.95,72.4,40.23
+gaussian,1,bilateral,76.95,72.49,40.87
+gaussian,1,gaussian blur 5x5,76.95,68.85,38.48
+gaussian,1,median 3x3,76.95,70.18,39.34
+gaussian,1,clahe,76.95,67.93,36.84
+gaussian,2,none,55.37,65.5,34.43
+gaussian,2,bilateral,55.37,69.17,37.55
+gaussian,2,gaussian blur 5x5,55.37,64.81,34.75
+gaussian,2,median 3x3,55.37,68.34,37.04
+gaussian,2,clahe,55.37,59.56,32.03
+gaussian,3,none,40.69,43.92,23.26
+gaussian,3,bilateral,40.69,57.67,31.6
+gaussian,3,gaussian blur 5x5,40.69,51.7,27.98
+gaussian,3,median 3x3,40.69,52.94,27.2
+gaussian,3,clahe,40.69,37.81,19.5
+gaussian,4,none,30.14,22.62,11.51
+gaussian,4,bilateral,30.14,40.2,20.96
+gaussian,4,gaussian blur 5x5,30.14,36.92,20.18
+gaussian,4,median 3x3,30.14,39.07,19.9
+gaussian,4,clahe,30.14,19.58,10.07
+gaussian,5,none,22.42,12.27,5.82
+gaussian,5,bilateral,22.42,22.62,11.12
+gaussian,5,gaussian blur 5x5,22.42,22.65,11.54
+gaussian,5,median 3x3,22.42,24.63,11.86
+gaussian,5,clahe,22.42,10.88,4.86
+poisson+read,1,none,76.93,72.19,39.21
+poisson+read,1,bilateral,76.93,74.11,40.32
+poisson+read,1,gaussian blur 5x5,76.93,68.57,37.62
+poisson+read,1,median 3x3,76.93,71.89,40.05
+poisson+read,1,clahe,76.93,67.99,36.35
+poisson+read,2,none,55.25,65.55,35.38
+poisson+read,2,bilateral,55.25,70.44,38.09
+poisson+read,2,gaussian blur 5x5,55.25,65.43,35.05
+poisson+read,2,median 3x3,55.25,67.73,36.54
+poisson+read,2,clahe,55.25,62.78,33.57
+poisson+read,3,none,40.22,49.78,27.63
+poisson+read,3,bilateral,40.22,59.38,32.25
+poisson+read,3,gaussian blur 5x5,40.22,52.58,28.61
+poisson+read,3,median 3x3,40.22,54.63,30.21
+poisson+read,3,clahe,40.22,47.7,25.3
+poisson+read,4,none,29.34,31.06,16.26
+poisson+read,4,bilateral,29.34,43.12,22.42
+poisson+read,4,gaussian blur 5x5,29.34,38.73,19.95
+poisson+read,4,median 3x3,29.34,40.83,21.77
+poisson+read,4,clahe,29.34,24.03,12.26
+poisson+read,5,none,21.22,14.19,6.64
+poisson+read,5,bilateral,21.22,23.49,11.43
+poisson+read,5,gaussian blur 5x5,21.22,25.32,12.59
+poisson+read,5,median 3x3,21.22,24.53,12.08
+poisson+read,5,clahe,21.22,10.62,4.52

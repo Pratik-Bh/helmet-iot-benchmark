@@ -1,0 +1,7 @@
+variant,size_MB,map5095,map50,lat_med_ms,lat_p95_ms
+FP32 reference,10.67,43.83,75.81,97.69,
+"paper: QDQ, Conv only, per-channel",3.21,39.35,69.63,108.76,246.11
+"QDQ, Conv only, per-tensor",3.1,40.2,72.49,106.08,197.49
+"QOperator, Conv only, per-channel",3.07,39.01,69.69,106.83,244.2
+"QDQ, all operators (head FP32), per-channel",4.52,39.29,69.41,104.12,249.8
+"QOperator, all operators (head FP32)",4.36,39.18,69.29,102.33,173.48

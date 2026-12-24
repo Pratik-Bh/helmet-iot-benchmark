@@ -1,0 +1,38 @@
+{
+ "train": {
+  "images": 338,
+  "instances": {
+   "driver_with_helmet": 409,
+   "bike": 466,
+   "driver": 358,
+   "passenger_with_helemt": 57,
+   "passenger_without_helemt": 81,
+   "passenger": 111,
+   "driver_without_helmet": 131
+  }
+ },
+ "val": {
+  "images": 72,
+  "instances": {
+   "driver_with_helmet": 73,
+   "passenger_with_helemt": 14,
+   "driver_without_helmet": 30,
+   "bike": 105,
+   "driver": 66,
+   "passenger_without_helemt": 15,
+   "passenger": 20
+  }
+ },
+ "test": {
+  "images": 75,
+  "instances": {
+   "driver_with_helmet": 73,
+   "passenger_with_helemt": 17,
+   "bike": 88,
+   "driver": 74,
+   "passenger": 24,
+   "driver_without_helmet": 37,
+   "passenger_without_helemt": 14
+  }
+ }
+}

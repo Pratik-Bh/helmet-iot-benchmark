@@ -1,0 +1,38 @@
+precision,op,group,ms_per_frame,nodes_per_frame
+FP32,Conv,convolution,66.66534285714285,88.0
+FP32,QuickGelu,"other float ops (SiLU, concat, resize, ...)",10.706628571428572,77.0
+FP32,ReorderOutput,"other float ops (SiLU, concat, resize, ...)",2.5522,29.0
+FP32,Split,"other float ops (SiLU, concat, resize, ...)",1.6667142857142858,11.0
+FP32,ReorderInput,"other float ops (SiLU, concat, resize, ...)",3.4695142857142858,22.0
+FP32,Add,"other float ops (SiLU, concat, resize, ...)",1.1577142857142857,16.0
+FP32,Concat,"other float ops (SiLU, concat, resize, ...)",5.174485714285714,21.0
+FP32,MaxPool,"other float ops (SiLU, concat, resize, ...)",0.19954285714285713,3.0
+FP32,Reshape,"other float ops (SiLU, concat, resize, ...)",0.18077142857142858,11.0
+FP32,FusedMatMul,"other float ops (SiLU, concat, resize, ...)",0.7580571428571429,2.0
+FP32,Softmax,"other float ops (SiLU, concat, resize, ...)",17.6214,2.0
+FP32,Upsample,"other float ops (SiLU, concat, resize, ...)",0.4920571428571429,2.0
+FP32,Transpose,"other float ops (SiLU, concat, resize, ...)",0.25465714285714286,1.0
+FP32,Sub,"other float ops (SiLU, concat, resize, ...)",0.04782857142857143,2.0
+FP32,Div,"other float ops (SiLU, concat, resize, ...)",0.025285714285714286,1.0
+FP32,Mul,"other float ops (SiLU, concat, resize, ...)",0.036,1.0
+FP32,Sigmoid,"other float ops (SiLU, concat, resize, ...)",0.06817142857142858,1.0
+INT8,QuantizeLinear,quantize/dequantize,8.634142857142857,74.0
+INT8,Transpose,"other float ops (SiLU, concat, resize, ...)",1.4373142857142855,15.0
+INT8,QLinearConv,convolution,55.359428571428566,82.0
+INT8,DequantizeLinear,quantize/dequantize,18.717971428571428,182.0
+INT8,Sigmoid,"other float ops (SiLU, concat, resize, ...)",13.012771428571428,78.0
+INT8,Mul,"other float ops (SiLU, concat, resize, ...)",11.96822857142857,78.0
+INT8,Split,"other float ops (SiLU, concat, resize, ...)",1.7625428571428572,11.0
+INT8,Add,"other float ops (SiLU, concat, resize, ...)",1.0038571428571428,15.0
+INT8,Concat,"other float ops (SiLU, concat, resize, ...)",5.651714285714286,21.0
+INT8,ReorderInput,"other float ops (SiLU, concat, resize, ...)",0.615,7.0
+INT8,MaxPool,"other float ops (SiLU, concat, resize, ...)",0.20348571428571427,3.0
+INT8,ReorderOutput,"other float ops (SiLU, concat, resize, ...)",0.4742571428571429,9.0
+INT8,Reshape,"other float ops (SiLU, concat, resize, ...)",0.17848571428571428,11.0
+INT8,FusedMatMul,"other float ops (SiLU, concat, resize, ...)",0.7963428571428571,2.0
+INT8,Softmax,"other float ops (SiLU, concat, resize, ...)",2.0210285714285714,2.0
+INT8,QLinearAdd,other quantized ops,0.043628571428571426,1.0
+INT8,Resize,"other float ops (SiLU, concat, resize, ...)",1.8702285714285714,2.0
+INT8,Conv,convolution,1.102,6.0
+INT8,Sub,"other float ops (SiLU, concat, resize, ...)",0.042542857142857146,2.0
+INT8,Div,"other float ops (SiLU, concat, resize, ...)",0.020714285714285713,1.0

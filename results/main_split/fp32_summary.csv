@@ -1,0 +1,6 @@
+,seed,seed,precision,precision,recall,recall,map50,map50,map5095,map5095,params_M,params_M
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,
+YOLO11n,1.0,1.0,81.52,5.23,65.88,1.13,75.22,1.39,42.41,1.08,2.61,0.0
+YOLOv5nu,1.0,1.0,72.42,1.57,68.78,1.83,73.67,0.35,41.88,0.74,2.64,0.0
+YOLOv8n,1.0,1.0,75.63,2.34,68.98,2.09,74.83,0.91,42.39,0.17,3.14,0.0
